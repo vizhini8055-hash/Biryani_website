@@ -1,0 +1,18 @@
+ .box {
+      width: 200px;
+      height: 200px;
+      background-color: red;
+      margin: 20px;
+    }
+
+    .half {
+      opacity: 0.5; /* 50% transparent */
+    }
+
+    .full {
+      opacity: 1;   /* fully visible */
+    }
+
+    .hidden {
+      opacity: 0;   /* fully invisible */
+    }

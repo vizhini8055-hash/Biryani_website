@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhai Biryani — Menu</title>
+  <meta name="description" content="Explore Bhai Biryani's full menu: biryanis, kebabs, breads, and desserts. Filter by spice level and veg/non-veg.">
+  <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> -->
+  <link rel="stylesheet" href="./bri.css">
+   <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" /> -->
+</head> 
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo">BB</div>
+        <strong style="font-family:'Playfair Display',serif; font-size:1.2rem">Bhai Biryani</strong>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#menu">Home</a></li>
+         <li><a href="indexbiryani.html#menu">Biryani</a></li>
+          <li><a href="indexkebabs.html#menu">Kebabs</a></li>
+          <li><a href="indexbreads.html#menu">Breads</a></li>
+          <li><a href="indexdesserts.html#menu">Desserts</a></li>
+
+        </ul>
+      </nav>
+      <button id="openCart" class="btn brand">Cart ▸</button>
+          </div>
+          <h1>How to Make a desert</h1>
+Dessert is a course that concludes a meal; <br>the course consists of sweet foods, such as cake, biscuit, ice cream, and possibly a beverage, <br>such as dessert wine or liqueur.<br> Some cultures sweeten foods that are more commonly savory to create desserts. <br>In some parts of the world, there is no tradition of a dessert course to conclude a meal.
+Wikipedia
+<h3>TypeSweet</h3>
+VariationsNumerous (biscuits, cakes, tarts, cookies, sandeshs, gelatins, ice creams, pastries, pies, puddings, custards, sweet soups, fruits etc.)
+</body>
+  </header>
+  <script src="./bri.js"></script>
+  </body>
+</html>
+
+  <script>
+    // ✅ TIP 1: Create image dynamically
+    const img = document.createElement("img");
+
+    // ✅ TIP 2: Set image source
+    img.src = "https://tse2.mm.bing.net/th/id/OIP.5Jvz2VBkULDKOZCDkse6BwHaEo?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3"; 
+
+    // ✅ TIP 3: Add attributes (alt, width, height)
+    img.alt = "Sample Image";
+    img.width = 200;
+    img.height = 200;
+
+    // ✅ TIP 4: Apply inline style
+    img.style.border = "2px solid black";
+    img.style.borderRadius = "10px";
+
+    // ✅ TIP 5: Append image to container
+    document.getElementById("container").appendChild(img);
+  </script>
+</body>
+</html> 
+
+
+
+<!-- <script>
+   function createImages() {
+  const container = document.getElementById("grid"); // target your grid
+  container.innerHTML = ""; // clear old stuff
+
+  const imgSources = [
+    "https://static.vecteezy.com/system/resources/thumbnails/038/970/594/small_2x/ai-generated-chicken-biryani.jpg",
+    "https://thumbs.dreamstime.com/z/dum-nalli-14704594.jpg",
+    "https://images.unsplash.com/photo-1544025162-d76694265947"
+  ];
+
+  imgSources.forEach(src => {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = "Menu item";
+    img.style.width = "200px";
+    img.style.margin = "10px";
+    img.style.borderRadius = "8px";
+    container.appendChild(img);
+  });
+}
+
+// run it
+createImages();
+</script>
+</body>
+</html> -->

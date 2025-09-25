@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    const app = document.getElementById("app");
+
+    // Create header image (Contact Us text with background splash)
+    const headerImg = document.createElement("h1");
+    headerImg.textContent = "Contact Us";
+    headerImg.style.fontSize = "40px";
+    headerImg.style.textAlign = "center";
+    headerImg.style.color = "#333";
+    headerImg.style.background = "linear-gradient(to right, red, orange, green, blue)";
+    headerImg.style.webkitBackgroundClip = "text";
+    headerImg.style.color = "transparent";
+    headerImg.style.marginBottom = "20px";
+    app.appendChild(headerImg);
+
+    // Address
+    const address = document.createElement("p");
+    address.innerHTML = "<b>Address:</b> 123 Celebration Avenue, Event City, EC 45678, Country";
+    app.appendChild(address);
+
+    // Email
+    const email = document.createElement("p");
+    email.innerHTML = '<b>Email:</b> <a href="mailto:info@wowevents.com">info@wowevents.com</a>';
+    app.appendChild(email);
+
+    // Phone
+    const phone = document.createElement("p");
+    phone.innerHTML = "<b>Phone:</b> +1 (800) 555-9876";
+    app.appendChild(phone);
+
+    // Website
+    const website = document.createElement("p");
+    website.innerHTML = '<b>Website:</b> <a href="http://www.wowevents.com" target="_blank">www.wowevents.com</a>';
+    app.appendChild(website);
+
+    // Follow us
+    const followTitle = document.createElement("h3");
+    followTitle.textContent = "Follow Us";
+    followTitle.style.marginTop = "20px";
+    app.appendChild(followTitle);
+
+    // Social links
+    const socials = document.createElement("p");
+    socials.innerHTML = `
+      <a href="https://instagram.com" target="_blank">Instagram</a> |
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+      <a href="https://facebook.com" target="_blank">Facebook</a>
+    `;
+    app.appendChild(socials);
+  </script>
+</body>
+</html>

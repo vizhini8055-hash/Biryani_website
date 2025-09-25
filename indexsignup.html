@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url("https://png.pngtree.com/thumb_back/fw800/background/20210427/pngtree-colorful-abstract-light-blurred-spot-background-image_674775.jpg") no-repeat center/cover;
+      font-family: Arial, sans-serif;
+    }
+    .signup-box {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 30px;
+      border-radius: 12px;
+      width: 300px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .signup-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .signup-box button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(90deg, #f06292, #ba68c8);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .signup-box button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // Create form container
+    const box = document.createElement("div");
+    box.className = "signup-box";
+
+    // Create form
+    const form = document.createElement("form");
+
+    // Full Name
+    const nameInput = document.createElement("input");
+    nameInput.type = "text";
+    nameInput.placeholder = "Full Name";
+    nameInput.required = true;
+
+    // Email
+    const emailInput = document.createElement("input");
+    emailInput.type = "email";
+    emailInput.placeholder = "Email";
+    emailInput.required = true;
+
+    // Password
+    const passInput = document.createElement("input");
+    passInput.type = "password";
+    passInput.placeholder = "Password";
+    passInput.required = true;
+
+    // Button
+    const btn = document.createElement("button");
+    btn.type = "submit";
+    btn.textContent = "Signup";
+
+    // Append to form
+    form.appendChild(nameInput);
+    form.appendChild(emailInput);
+    form.appendChild(passInput);
+    form.appendChild(btn);
+
+    // Handle submit
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Signup Successful!\nWelcome " + nameInput.value);
+    });
+
+    // Add form to box
+    box.appendChild(form);
+    document.body.appendChild(box);
+  </script>
+</body>
+</html>

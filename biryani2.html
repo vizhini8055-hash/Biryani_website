@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhai Biryani — Menu</title>
+  <meta name="description" content="Explore Bhai Biryani's full menu: biryanis, kebabs, breads, and desserts. Filter by spice level and veg/non-veg.">
+  <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> -->
+  <link rel="stylesheet" href="./biryani2.css">
+   <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" /> -->
+</head> 
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo">BB</div>
+        <strong style="font-family:'Playfair Display',serif; font-size:1.2rem">Bhai Biryani</strong>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#menu">Home</a></li>
+          <li><a href="#biryani">Biryani</a></li>
+          <li><a href="#kebabs">Kebabs</a></li>
+          <li><a href="#breads">Breads</a></li>
+          <li><a href="#desserts">Desserts</a></li>
+        </ul>
+      </nav>
+      <button id="openCart" class="btn brand">Cart ▸</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="container">
+    <section class="hero">
+      <div>
+        <span class="pill hot">Spice Levels • Veg/Non-Veg filters</span>
+        <h1>Our Full Menu</h1>
+        <p class="sub">Layered dum biryanis, charcoal-smoked kebabs, soft naans, and indulgent desserts. Use filters to find your perfect plate.</p>
+      </div>
+      <div class="hero-card" role="img:https://img.freepik.com/premium-photo/free-delivery-concept_173387-4723.jpg" aria-label="A handi of steaming biryani">
+        <div class="ribbon">Free Delivery over ₹499</div>
+      </div>
+    </section>
+
+    <!-- Sticky subnav -->
+    <nav class="subnav" aria-label="Categories">
+      <div class="row">
+        <div class="tabs" id="tabs">
+          <button class="tab active" data-cat="all">All</button>
+          <button class="tab" data-cat="biryani">Biryani</button>
+          <button class="tab" data-cat="kebabs">Kebabs</button>
+          <button class="tab" data-cat="breads">Breads</button>
+          <button class="tab" data-cat="desserts">Desserts</button>
+          <button class="tab" data-cat="beverages">Beverages</button>
+        </div>
+        <div class="controls">
+          <div class="select">
+            <label for="veg" class="tiny">Type</label>
+            <select id="veg">
+              <option value="any">Veg & Non-Veg</option>
+              <option value="veg">Veg Only</option>
+              <option value="nonveg">Non-Veg Only</option>
+            </select>
+          </div>
+          <div class="select">
+            <label for="spice" class="tiny">Spice</label>
+            <select id="spice">
+              <option value="any">Any</option>
+              <option value="mild">Mild</option>
+              <option value="medium">Medium</option>
+              <option value="hot">Hot</option>
+            </select>
+          </div>
+          <div class="select">
+            <label for="sort" class="tiny">Sort</label>
+            <select id="sort">
+              <option value="pop">Most Popular</option>
+              <option value="priceAsc">Price: Low to High</option>
+              <option value="priceDesc">Price: High to Low</option>
+            </select>
+          </div>
+          <div class="search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M21 21l-4.3-4.3M10.8 18a7.2 7.2 0 1 1 0-14.4 7.2 7.2 0 0 1 0 14.4z" stroke="#9aa3ad" stroke-width="2" stroke-linecap="round"/></svg>
+            <input id="query" placeholder="Search dishes…">
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Menu Grid -->
+  <main class="container">
+    <section id="list">
+      <div class="grid" id="grid" role="list"></div>
+    </section>
+  </main>
+
+  <!-- Quick View Modal -->
+  <dialog id="quick">
+    <form method="dialog" style="margin:0">
+      <div class="modal" id="modalBody">
+        <!-- JS fills -->
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:10px; padding:12px 2px 2px">
+        <button class="btn ghost" value="cancel">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="drawer" aria-label="Cart drawer">
+    <div class="drawer-head">
+      <strong>🧺 Your Cart</strong>
+      <button class="btn ghost" id="closeCart">Close ✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div style="display:flex; align-items:center; justify-content:space-between">
+        <div><span class="tiny">Subtotal</span><div style="font-weight:800; font-size:1.2rem">₹<span id="subtotal">0</span></div></div>
+        <button class="btn brand" id="checkout">Checkout ▸</button>
+      </div>
+      <p class="tiny" id="cartMsg" style="margin:.5rem 0 0"></p>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap">
+      <div style="display:flex; align-items:center; gap:10px">
+        <div class="logo">BB</div>
+        <div>
+          <strong>Bhai Biryani</strong><div class="tiny">Mon–Sun 11:00–23:00 • 123 Spice Street</div>
+        </div>
+      </div>
+      <div class="tiny">© <span id="yr"></span> Bhai Biryani</div>
+    </div>
+  </footer>
+  <script src="./biryani2.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhai Biryani — Menu</title>
+  <meta name="description" content="Explore Bhai Biryani's full menu: biryanis, kebabs, breads, and desserts. Filter by spice level and veg/non-veg.">
+  <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> -->
+  <link rel="stylesheet" href="./bri.css">
+   <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" /> -->
+</head> 
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="logo">BB</div>
+        <strong style="font-family:'Playfair Display',serif; font-size:1.2rem">Bhai Biryani</strong>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html#menu">Home</a></li>
+         <li><a href="indexbiryani.html#menu">Biryani</a></li>
+          <li><a href="indexkebabs.html#menu">Kebabs</a></li>
+          <li><a href="indexbreads.html#menu">Breads</a></li>
+          <li><a href="indexdesserts.html#menu">Desserts</a></li>
+
+        </ul>
+      </nav>
+      <button id="openCart" class="btn brand">Cart ▸</button>
+          </div>
+          <h1>how prepared kebab-meat-sandwich-7414529_1280</h1>
+           kabab is a variety of roasted meat dishes that originated in the Middle East. <br>Kebabs consist of cut up ground meat, <br>sometimes with vegetables and various other accompaniments according to the specific recipe.<br> Although kebabs are typically cooked on a skewer over a fire,<br> some kebab dishes are oven-baked in a pan, or prepared as a stew such as tas kebab.<br> The traditional meat for kebabs is most often lamb meat,<br> but regional recipes may include beef, goat, chicken, fish, or even pork.
+  </header>
+  <script src="./bri.js"></script>
+  </body>
+</html>
+
+  <script>
+    // ✅ TIP 1: Create image dynamically
+    const img = document.createElement("img");
+
+    // ✅ TIP 2: Set image source
+    //  img.className="Image1"
+    img.src = "https://cdn.pixabay.com/photo/2022/08/27/14/02/kebab-meat-sandwich-7414529_1280.jpg"; 
+
+    // ✅ TIP 3: Add attributes (alt, width, height)
+    img.alt = "Sample Image";
+    img.width = 200;
+    img.height = 200;
+
+    // ✅ TIP 4: Apply inline style
+    img.style.border = "2px solid black";
+    img.style.borderRadius = "10px";
+
+    // ✅ TIP 5: Append image to container
+    document.getElementById("container").appendChild(img);
+  </script>
+</body>
+</html>
